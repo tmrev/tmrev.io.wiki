@@ -70,8 +70,8 @@ TMDB_API_URL="https://api.themoviedb.org/3/"
 
 
 # api
-TMREV_API=""
-NEXT_PUBLIC_TMREV_API=""
+TMREV_API="http://localhost:8080"
+NEXT_PUBLIC_TMREV_API="http://localhost:8080"
 
 ```
 
