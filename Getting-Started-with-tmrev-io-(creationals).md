@@ -59,7 +59,7 @@ with your information filled in accordingly.
 ```
 
 #firebase auth
-NEXT_PUBLIC_PRIVATE_KEY=""
+NEXT_PUBLIC_PRIVATE_KEY='{"privateKey": "-----BEGIN PRIVATE KEY----- ... ------END PRIVATE KEY-----\n"}'
 NEXT_PUBLIC_CLIENT_EMAIL=""
 NEXT_PUBLIC_PROJECT_ID=""
 
@@ -74,8 +74,8 @@ TMREV_API="http://localhost:8080"
 NEXT_PUBLIC_TMREV_API="http://localhost:8080"
 
 ```
-
-4. Make sure to fill in the `PRIVATE_KEY` `CLIENT_EMAIL` and `PROJECT_ID` from the downloaded JSON file
+3. Make sure to replace the `privateKey` value with your firebase private key
+4. Make sure to fill in the `CLIENT_EMAIL` and `PROJECT_ID` from the downloaded JSON file
 
 
 That completes set up for the **Firebase** section
