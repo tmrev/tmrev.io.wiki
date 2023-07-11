@@ -3,7 +3,7 @@ tmrev-io is the frontend repository for the [tmrev.io](tmrev.io) website
 
 
 
-## Thing you'll need to get started
+## Things you'll need to get started
 
 * Firebase Account
 * TMDB API key
@@ -50,7 +50,7 @@ with your information filled in accordingly.
 **Getting Auth Config**
 1. Navigate to back your firebase project `Project Settings > Service Account`
 2. Click the "Generate new private key"
-3. A JSON file should installed on your computer 
+3. A JSON file should have downloaded to your computer 
 4. Make note of its contents
 
 **Creating .env.local**
@@ -73,9 +73,18 @@ TMDB_API_URL="https://api.themoviedb.org/3/"
 TMREV_API="http://localhost:8080"
 NEXT_PUBLIC_TMREV_API="http://localhost:8080"
 
+# firebase config
+NEXT_PUBLIC_API_KEY=""
+NEXT_PUBLIC_APP_ID=""
+NEXT_PUBLIC_AUTH_DOMAIN=""
+NEXT_PUBLIC_MESSAGING_SENDER_ID=""
+NEXT_PUBLIC_PROJECT_ID=""
+NEXT_PUBLIC_STORAGE_BUCKET=""
+
 ```
 3. Make sure to replace the `privateKey` value with your firebase private key
 4. Make sure to fill in the `CLIENT_EMAIL` and `PROJECT_ID` from the downloaded JSON file
+5. Fill in all of the firebase config env variables from your firebase project settings under the general tab. Scroll to the bottom of the page you should see the rest of the variables.
 
 
 That completes set up for the **Firebase** section
@@ -85,7 +94,7 @@ That completes set up for the **Firebase** section
 You will need to create an account for this section
 
 1. Navigate to the API [section](https://www.themoviedb.org/settings/api)
-2. Follow the sets to receive you're own API key
+2. Follow the sets to receive you're own API key (The information you fill out doesn't matter)
 3. added you're keys to the "the movie database" section of the `.env.local` file
 
 
